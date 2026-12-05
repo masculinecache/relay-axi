@@ -1,0 +1,4 @@
+title = "relay-axi gitleaks config"
+
+[extend]
+useDefault = true

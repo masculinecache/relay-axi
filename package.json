@@ -1,0 +1,54 @@
+{
+  "name": "@masculinecache/relay-axi",
+  "version": "0.1.0",
+  "description": "Agent-ergonomic Wyolet Relay CLI — BWS key seeding, provider management, pool/policy sync, connectivity testing via TOON output",
+  "type": "module",
+  "bin": {
+    "relay-axi": "./bin/relay-axi.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "tsup"
+  },
+  "files": [
+    "bin/",
+    "dist/",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "author": "masculinecache (https://github.com/masculinecache)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/masculinecache/relay-axi.git"
+  },
+  "homepage": "https://github.com/masculinecache/relay-axi#readme",
+  "bugs": {
+    "url": "https://github.com/masculinecache/relay-axi/issues"
+  },
+  "keywords": [
+    "relay",
+    "wyolet",
+    "llm",
+    "router",
+    "agent",
+    "cli",
+    "toon",
+    "axi",
+    "bws"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.7.0"
+  }
+}
