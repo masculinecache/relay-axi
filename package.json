@@ -1,6 +1,6 @@
 {
   "name": "@masculinecache/relay-axi",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Agent-ergonomic Wyolet Relay CLI — BWS key seeding, provider management, pool/policy sync, connectivity testing via TOON output",
   "type": "module",
   "bin": {
@@ -13,6 +13,7 @@
   "files": [
     "bin/",
     "dist/",
+    "skills/",
     "README.md"
   ],
   "engines": {
