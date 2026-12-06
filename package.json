@@ -1,10 +1,10 @@
 {
   "name": "@masculinecache/relay-axi",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Agent-ergonomic Wyolet Relay CLI — BWS key seeding, provider management, pool/policy sync, connectivity testing via TOON output",
   "type": "module",
   "bin": {
-    "relay-axi": "./bin/relay-axi.js"
+    "relay-axi": "bin/relay-axi"
   },
   "scripts": {
     "build": "tsup",
